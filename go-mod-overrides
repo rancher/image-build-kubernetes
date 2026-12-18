@@ -5,4 +5,4 @@
 # in rancher/image-build-base. Keep an entry here only if it's specific to this repo.
 
 # We need to maintain the fork for the cadvisor support in 1.37+ for different containerd path
--replace github.com/google/cadvisor/lib=github.com/k3s-io/cadvisor/lib@v0.60.5-k3s1
+-replace github.com/google/cadvisor/lib=github.com/k3s-io/cadvisor/lib@v0.61.0-k3s1
